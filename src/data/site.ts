@@ -6,7 +6,7 @@ export interface SocialAccount {
 
 export const contactEmail = 'arosado-26@hotmail.com';
 
-export const cvUrl = '/CV_Anthony_Rosado.pdf';
+export const cvUrl = '/Anthony_Rosado_CV.pdf';
 
 export const accounts: SocialAccount[] = [
     {
